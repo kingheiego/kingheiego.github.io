@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Public Profile</title>
+    <meta
+      name="description"
+      content="Public profile, official links, and contact hub for app review and brand verification."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow" id="site-kicker">Public Profile</p>
+        <h1 class="hero-title" id="brand-name">Brand Name</h1>
+        <p class="hero-subtitle" id="brand-subtitle">Brand Subtitle</p>
+        <p class="hero-summary" id="hero-summary">
+          This page is maintained as an official public profile hub.
+        </p>
+        <div class="hero-actions" id="hero-actions"></div>
+      </header>
+
+      <main class="content-grid">
+        <section class="card card-wide">
+          <div class="section-label">Identity</div>
+          <div class="identity-grid">
+            <div>
+              <h2 class="section-title">經營者</h2>
+              <p class="identity-name" id="owner-name">Owner Name</p>
+              <p class="identity-role" id="owner-role">Owner Role</p>
+            </div>
+            <div>
+              <h2 class="section-title">用途說明</h2>
+              <p class="body-copy" id="verification-note">
+                This page explains who runs the brand and where to find official
+                channels.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-label">About</div>
+          <h2 class="section-title" id="about-title">About</h2>
+          <p class="body-copy" id="about-body"></p>
+        </section>
+
+        <section class="card">
+          <div class="section-label">Contact</div>
+          <h2 class="section-title">聯絡方式</h2>
+          <div class="contact-list" id="contact-list"></div>
+        </section>
+
+        <section class="card">
+          <div class="section-label">Channels</div>
+          <h2 class="section-title">官方公開入口</h2>
+          <div class="link-list" id="primary-links"></div>
+        </section>
+
+        <section class="card">
+          <div class="section-label">Notes</div>
+          <h2 class="section-title" id="notes-title">Notes</h2>
+          <p class="body-copy" id="notes-body"></p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p id="footer-line">
+          Maintained as a public profile hub for official links and contact.
+        </p>
+      </footer>
+    </div>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

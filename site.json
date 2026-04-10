@@ -1,0 +1,58 @@
+{
+  "meta_title": "THE.EGO.PROJECT | Public Profile",
+  "site_kicker": "Official Public Profile",
+  "brand_name": "THE.EGO.PROJECT",
+  "brand_subtitle": "異度聞錄",
+  "hero_summary": "這是一個公開可訪問的品牌與經營者門牌頁，集中列出官方社交入口、聯絡方式，以及此頁存在的用途，方便平台審查與外部查證。",
+  "owner_name": "Kinghei",
+  "owner_role": "品牌經營者與主要維護者",
+  "verification_note": "此頁用作公開身份與聯絡樞紐。若你要提交 Meta 驗證，建議先把 owner_name 改成你的法定姓名，並確保聯絡 email 與送審資料一致。",
+  "about_title": "品牌說明",
+  "about_body": "THE.EGO.PROJECT 是一個以動漫角色、場景與情緒補完為核心的影像創作品牌，重點不是炫技，而是把原作裡未被真實鏡頭拍下來的瞬間，轉化成近似劇照與寫真紀錄的畫面。",
+  "notes_title": "此頁用途",
+  "notes_body": "此頁不代替完整官網，而是提供一個長期穩定、公開可讀的入口，集中展示品牌身份、經營者、官方社交渠道與聯絡方式，供平台審查、合作方與第三方查證使用。",
+  "footer_line": "Maintained as a lightweight official profile hub for contact, platform review, and public verification.",
+  "hero_actions": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/the.ego.project/"
+    },
+    {
+      "label": "Threads",
+      "url": "https://www.threads.com/@the.ego.project",
+      "style": "secondary"
+    }
+  ],
+  "contacts": [
+    {
+      "label": "Email",
+      "value": "ego.w.creative@gmail.com",
+      "url": "mailto:ego.w.creative@gmail.com"
+    },
+    {
+      "label": "Operator",
+      "value": "Kinghei"
+    },
+    {
+      "label": "Status",
+      "value": "Independent owner-operated brand"
+    }
+  ],
+  "primary_links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/the.ego.project/",
+      "url_label": "@the.ego.project"
+    },
+    {
+      "label": "Threads",
+      "url": "https://www.threads.com/@the.ego.project",
+      "url_label": "@the.ego.project"
+    },
+    {
+      "label": "Contact Email",
+      "url": "mailto:ego.w.creative@gmail.com",
+      "url_label": "ego.w.creative@gmail.com"
+    }
+  ]
+}
